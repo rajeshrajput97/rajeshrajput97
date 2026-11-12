@@ -58,10 +58,12 @@ I am targeting **Enterprise AI Architect**, **Cloud & AI Architect**, **Principa
 
 ## Featured projects
 
-Small, runnable reference implementations that show how I approach RAG, lakehouse design, and multi-agent orchestration. Each repo includes architecture notes, sample data or a local fallback, and tests that run offline.
+Reference architectures, infrastructure as code, and small runnable samples that show how I design cloud and AI platforms. The samples include architecture notes and tests that run offline.
 
 | Repository | What it demonstrates |
 | --- | --- |
+| [cloud-ai-architecture-portfolio](https://github.com/rajeshrajput97/cloud-ai-architecture-portfolio) | Reference architectures and ADRs: an Azure AI landing zone, a multi-cloud lakehouse with Databricks and Fabric, an enterprise GenAI platform with governance and LLMOps, agentic AI on Azure AI Foundry, and an AWS data-platform migration |
+| [terraform-azure-ai-platform](https://github.com/rajeshrajput97/terraform-azure-ai-platform) | Terraform modules for an Azure AI platform — resource group, VNet, Key Vault, ADLS Gen2, Azure OpenAI, Databricks, and Log Analytics — with dev and prod examples |
 | [enterprise-rag-azure](https://github.com/rajeshrajput97/enterprise-rag-azure) | RAG reference path: chunking, retrieval, prompt assembly, and a FastAPI endpoint, with pluggable Azure OpenAI / OpenAI clients and a local stub for offline tests |
 | [databricks-medallion-lakehouse](https://github.com/rajeshrajput97/databricks-medallion-lakehouse) | Bronze / silver / gold pipeline with sample data, a Delta-style warehouse layout, and data quality checks (PySpark when available, pandas fallback) |
 | [agentic-ai-orchestrator](https://github.com/rajeshrajput97/agentic-ai-orchestrator) | Minimal multi-agent tool-calling framework with a planner, executor, and tool registry, plus an offline mock LLM for tests |
