@@ -67,6 +67,7 @@ Reference architectures, infrastructure as code, and small runnable samples that
 | [enterprise-rag-azure](https://github.com/rajeshrajput97/enterprise-rag-azure) | RAG reference path: chunking, retrieval, prompt assembly, and a FastAPI endpoint, with pluggable Azure OpenAI / OpenAI clients and a local stub for offline tests |
 | [databricks-medallion-lakehouse](https://github.com/rajeshrajput97/databricks-medallion-lakehouse) | Bronze / silver / gold pipeline with sample data, a Delta-style warehouse layout, and data quality checks (PySpark when available, pandas fallback) |
 | [agentic-ai-orchestrator](https://github.com/rajeshrajput97/agentic-ai-orchestrator) | Minimal multi-agent tool-calling framework with a planner, executor, and tool registry, plus an offline mock LLM for tests |
+| [enterprise-ai-guardrails](https://github.com/rajeshrajput97/enterprise-ai-guardrails) | LLM gateway sample: PII detection and redaction, prompt-injection screening, policy checks, and an audit trail, with a local stub so tests run offline |
 
 ## Contact
 
